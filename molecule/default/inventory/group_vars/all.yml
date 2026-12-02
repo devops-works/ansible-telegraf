@@ -4,9 +4,9 @@ telegraf_enabled: "true"
 telegraf_inputs:
   procstat:
     pattern: '"."'
-    pid_tag: "true"
+    tag_with: ["pid"]
     pid_finder: '"native"'
-    fieldpass: '[ "cpu_time_user", "cpu_usage", "memory_rss" ]'
+    fieldinclude: '[ "cpu_time_user", "cpu_usage", "memory_rss" ]'
 
 telegraf_processors:
   regex:
